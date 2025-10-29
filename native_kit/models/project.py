@@ -9,4 +9,3 @@ class Project(models.Model):
         related_name='projects',
         on_delete=models.PROTECT
     )
-
