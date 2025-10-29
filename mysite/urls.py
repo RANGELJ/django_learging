@@ -19,6 +19,5 @@ from django.urls import path, include
 
 urlpatterns = [
     path('admin/', admin.site.urls),
-    # path('polls/', include('polls.urls'))
-    path('indigoLounge/', include('IndigoLounge.urls'))
+    path('native_kit/', include('native_kit.urls'))
 ]
